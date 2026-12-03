@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DayGate Sicherheitsprüfung</title>
+<style>html,body{margin:0;height:100%;background:transparent;color:#e8ecf8;font:16px system-ui,-apple-system,sans-serif}body{display:flex;align-items:center;justify-content:center}</style>
+</head>
+<body>
+<div id="w"></div>
+<script>
+/* DayGate: Sicherheitspruefung fuer die App. Wird von der App (dg-sync.js) als Fenster eingeblendet.
+   Das Ergebnis geht nur an die App-Herkuenfte unten, nie an fremde Seiten. */
+(function () {
+  "use strict";
+  var ALLOW = ["capacitor://localhost", "https://localhost", "http://localhost"];
+  function send(m) { if (window.parent === window) return; ALLOW.forEach(function (o) { try { window.parent.postMessage(m, o) } catch (e) {} }) }
+  var site = "";
+  try { site = new URLSearchParams(location.hash.slice(1)).get("site") || "" } catch (e) {}
+  window.dgTsLoad = function () {
+    if (!site || !window.turnstile) { send({ dgCaptchaErr: "config" }); return }
+    window.turnstile.render("#w", {
+      sitekey: site, theme: "dark", language: "de", appearance: "always",
+      callback: function (t) { send({ dgCaptcha: t }) },
+      "error-callback": function () { send({ dgCaptchaErr: "error" }); return true },
+      "expired-callback": function () { send({ dgCaptchaErr: "expired" }) }
+    });
+  };
+})();
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=dgTsLoad&render=explicit" async defer></script>
+</body>
+</html>
