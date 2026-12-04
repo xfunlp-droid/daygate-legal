@@ -1,4 +1,4 @@
-# Datenschutzerklärung für die App DayGate
+# Datenschutzerklärung für DayGate (App und Website)
 
 Stand: Dezember 2026
 
@@ -145,6 +145,16 @@ Diese Daten bleiben nur auf dem Gerät, auf dem du sie eingetragen hast. Auf ein
 **Rechtsgrundlage:** Art. 6 Abs. 1 lit. b DSGVO für die Funktionen, die du nutzt. Meldungen, Sperrliste und das Ausblenden gemeldeter Profile beruhen auf Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren Gemeinschaft).
 
 **Speicherdauer:** Wochenpunkte löschen wir nach 12 Wochen (die Rangliste zeigt nur die laufende Woche), Anfeuern und Anstupsen nach 30 Tagen, Meldungen 6 Monate nach Eingang. Alles andere speichern wir, solange dein Konto besteht. Mit „Konto löschen“ werden Profil, Punkte, Freundschaften, Mitgliedschaften, Anfeuern, Blockierungen und Meldungen gegen dich sofort gelöscht. Meldungen, die du selbst abgegeben hast, bleiben ohne Bezug zu dir bis zum Ende ihrer Frist bestehen, damit die Prüfung des gemeldeten Profils möglich bleibt. Verlässt du eine Gruppe oder Gilde, endet deine Mitgliedschaft sofort; leere Gruppen und Gilden werden automatisch gelöscht.
+
+## 14b. Website daygate.de
+
+**Hosting:** Unsere Website wird über GitHub Pages bereitgestellt. Anbieter: GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA, in der EU GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande. Beim Aufruf der Website protokolliert und speichert GitHub deine IP-Adresse zu Sicherheitszwecken. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung der Website).
+
+**Übermittlung in die USA:** GitHub ist nach dem EU-US Data Privacy Framework zertifiziert und nutzt nach eigenen Angaben für Übermittlungen in der Regel die EU-Standardvertragsklauseln. Datenschutzhinweise: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+**Keine Cookies, kein Tracking:** Wir setzen auf der Website keine Cookies und keine Analyse- oder Werbedienste ein. Schriften und Bilder werden von unserer eigenen Website geladen. Links zu TestFlight und zum App Store führen zu Apple. Für die Sicherheitsprüfung bei der Anmeldung gilt Abschnitt 14.
+
+**Kontakt per E-Mail:** Wenn du uns schreibst, verarbeiten wir deine Angaben, um dein Anliegen zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO).
 
 ## 15. Deine Rechte
 Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Erteilte Einwilligungen kannst du jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3), in DayGate meist direkt über die Einstellungen deines Handys.
